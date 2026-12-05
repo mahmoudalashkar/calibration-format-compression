@@ -82,5 +82,3 @@ quantization of small instruction-tuned LLMs: Effects on instruction-following. 
 Lebanese American University.
 ```
 
-## License
-MIT
