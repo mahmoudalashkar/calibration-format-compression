@@ -1,0 +1,97 @@
+method,size,condition,seed,run,seconds,source
+wanda,0.5B,c4_chat,0,qwen0.5b_wanda50_c4_chat_s0,107.3,run_info.json
+wanda,0.5B,c4_chat,1,qwen0.5b_wanda50_c4_chat_s1,108.0,run_info.json
+wanda,0.5B,c4_chat,2,qwen0.5b_wanda50_c4_chat_s2,107.4,run_info.json
+wanda,0.5B,c4_plain,0,qwen0.5b_wanda50_c4_plain_s0,106.8,run_info.json
+wanda,0.5B,c4_plain,1,qwen0.5b_wanda50_c4_plain_s1,107.4,run_info.json
+wanda,0.5B,c4_plain,2,qwen0.5b_wanda50_c4_plain_s2,106.2,run_info.json
+wanda,0.5B,inst_chat,0,qwen0.5b_wanda50_inst_chat_s0,106.5,run_info.json
+wanda,0.5B,inst_chat,1,qwen0.5b_wanda50_inst_chat_s1,107.6,run_info.json
+wanda,0.5B,inst_chat,2,qwen0.5b_wanda50_inst_chat_s2,107.2,run_info.json
+wanda,0.5B,inst_plain,0,qwen0.5b_wanda50_inst_plain_s0,107.2,run_info.json
+wanda,0.5B,inst_plain,1,qwen0.5b_wanda50_inst_plain_s1,106.1,run_info.json
+wanda,0.5B,inst_plain,2,qwen0.5b_wanda50_inst_plain_s2,107.0,run_info.json
+wanda,1.5B,c4_chat,0,qwen1.5b_wanda50_c4_chat_s0,182.3,run_info.json
+wanda,1.5B,c4_chat,1,qwen1.5b_wanda50_c4_chat_s1,190.1,run_info.json
+wanda,1.5B,c4_chat,2,qwen1.5b_wanda50_c4_chat_s2,181.2,run_info.json
+wanda,1.5B,c4_plain,0,qwen1.5b_wanda50_c4_plain_s0,184.0,run_info.json
+wanda,1.5B,c4_plain,1,qwen1.5b_wanda50_c4_plain_s1,182.0,run_info.json
+wanda,1.5B,c4_plain,2,qwen1.5b_wanda50_c4_plain_s2,191.1,run_info.json
+wanda,1.5B,inst_chat,0,qwen1.5b_wanda50_inst_chat_s0,179.7,run_info.json
+wanda,1.5B,inst_chat,1,qwen1.5b_wanda50_inst_chat_s1,184.6,run_info.json
+wanda,1.5B,inst_chat,2,qwen1.5b_wanda50_inst_chat_s2,180.6,run_info.json
+wanda,1.5B,inst_plain,0,qwen1.5b_wanda50_inst_plain_s0,179.6,run_info.json
+wanda,1.5B,inst_plain,1,qwen1.5b_wanda50_inst_plain_s1,184.6,run_info.json
+wanda,1.5B,inst_plain,2,qwen1.5b_wanda50_inst_plain_s2,181.1,run_info.json
+sparsegpt,0.5B,c4_chat,0,qwen0.5b_sparsegpt50_c4_chat_s0,255.5,file times
+sparsegpt,0.5B,c4_chat,1,qwen0.5b_sparsegpt50_c4_chat_s1,259.5,file times
+sparsegpt,0.5B,c4_chat,2,qwen0.5b_sparsegpt50_c4_chat_s2,261.3,file times
+sparsegpt,0.5B,c4_plain,0,qwen0.5b_sparsegpt50_c4_plain_s0,260.3,file times
+sparsegpt,0.5B,c4_plain,1,qwen0.5b_sparsegpt50_c4_plain_s1,250.8,file times
+sparsegpt,0.5B,c4_plain,2,qwen0.5b_sparsegpt50_c4_plain_s2,251.5,file times
+sparsegpt,0.5B,inst_chat,0,qwen0.5b_sparsegpt50_inst_chat_s0,256.1,file times
+sparsegpt,0.5B,inst_chat,1,qwen0.5b_sparsegpt50_inst_chat_s1,254.1,file times
+sparsegpt,0.5B,inst_chat,2,qwen0.5b_sparsegpt50_inst_chat_s2,246.0,file times
+sparsegpt,0.5B,inst_plain,0,qwen0.5b_sparsegpt50_inst_plain_s0,247.8,file times
+sparsegpt,0.5B,inst_plain,1,qwen0.5b_sparsegpt50_inst_plain_s1,246.7,file times
+sparsegpt,0.5B,inst_plain,2,qwen0.5b_sparsegpt50_inst_plain_s2,251.2,file times
+sparsegpt,1.5B,c4_chat,0,qwen1.5b_sparsegpt50_c4_chat_s0,655.4,file times
+sparsegpt,1.5B,c4_chat,1,qwen1.5b_sparsegpt50_c4_chat_s1,653.4,file times
+sparsegpt,1.5B,c4_chat,2,qwen1.5b_sparsegpt50_c4_chat_s2,634.3,file times
+sparsegpt,1.5B,c4_plain,0,qwen1.5b_sparsegpt50_c4_plain_s0,634.9,file times
+sparsegpt,1.5B,c4_plain,1,qwen1.5b_sparsegpt50_c4_plain_s1,651.4,file times
+sparsegpt,1.5B,c4_plain,2,qwen1.5b_sparsegpt50_c4_plain_s2,639.9,file times
+sparsegpt,1.5B,inst_chat,0,qwen1.5b_sparsegpt50_inst_chat_s0,648.8,file times
+sparsegpt,1.5B,inst_chat,1,qwen1.5b_sparsegpt50_inst_chat_s1,642.8,file times
+sparsegpt,1.5B,inst_chat,2,qwen1.5b_sparsegpt50_inst_chat_s2,635.6,file times
+sparsegpt,1.5B,inst_plain,0,qwen1.5b_sparsegpt50_inst_plain_s0,650.5,file times
+sparsegpt,1.5B,inst_plain,1,qwen1.5b_sparsegpt50_inst_plain_s1,651.1,file times
+sparsegpt,1.5B,inst_plain,2,qwen1.5b_sparsegpt50_inst_plain_s2,650.5,file times
+awq,0.5B,c4_chat,0,qwen0.5b_awq4_c4_chat_s0,1664.9,file times
+awq,0.5B,c4_chat,1,qwen0.5b_awq4_c4_chat_s1,1655.9,file times
+awq,0.5B,c4_chat,2,qwen0.5b_awq4_c4_chat_s2,1639.7,file times
+awq,0.5B,c4_plain,0,qwen0.5b_awq4_c4_plain_s0,1670.1,file times
+awq,0.5B,c4_plain,1,qwen0.5b_awq4_c4_plain_s1,1669.1,file times
+awq,0.5B,c4_plain,2,qwen0.5b_awq4_c4_plain_s2,1654.7,file times
+awq,0.5B,inst_chat,0,qwen0.5b_awq4_inst_chat_s0,1655.5,file times
+awq,0.5B,inst_chat,1,qwen0.5b_awq4_inst_chat_s1,1621.5,file times
+awq,0.5B,inst_chat,2,qwen0.5b_awq4_inst_chat_s2,1642.9,file times
+awq,0.5B,inst_plain,0,qwen0.5b_awq4_inst_plain_s0,1662.7,file times
+awq,0.5B,inst_plain,1,qwen0.5b_awq4_inst_plain_s1,1638.4,file times
+awq,0.5B,inst_plain,2,qwen0.5b_awq4_inst_plain_s2,1650.3,file times
+awq,1.5B,c4_chat,0,qwen1.5b_awq4_c4_chat_s0,3367.0,file times
+awq,1.5B,c4_chat,1,qwen1.5b_awq4_c4_chat_s1,3402.6,file times
+awq,1.5B,c4_chat,2,qwen1.5b_awq4_c4_chat_s2,3551.4,file times
+awq,1.5B,c4_plain,0,qwen1.5b_awq4_c4_plain_s0,3265.6,file times
+awq,1.5B,c4_plain,1,qwen1.5b_awq4_c4_plain_s1,3385.0,file times
+awq,1.5B,c4_plain,2,qwen1.5b_awq4_c4_plain_s2,3448.0,file times
+awq,1.5B,inst_chat,0,qwen1.5b_awq4_inst_chat_s0,3390.8,file times
+awq,1.5B,inst_chat,1,qwen1.5b_awq4_inst_chat_s1,3271.7,file times
+awq,1.5B,inst_chat,2,qwen1.5b_awq4_inst_chat_s2,3307.4,file times
+awq,1.5B,inst_plain,0,qwen1.5b_awq4_inst_plain_s0,3348.4,file times
+awq,1.5B,inst_plain,1,qwen1.5b_awq4_inst_plain_s1,3367.9,file times
+awq,1.5B,inst_plain,2,qwen1.5b_awq4_inst_plain_s2,3492.8,file times
+gptq,0.5B,c4_chat,0,qwen0.5b_gptq4_c4_chat_s0,277.2,gptq_results.csv
+gptq,0.5B,c4_chat,1,qwen0.5b_gptq4_c4_chat_s1,270.0,gptq_results.csv
+gptq,0.5B,c4_chat,2,qwen0.5b_gptq4_c4_chat_s2,266.7,gptq_results.csv
+gptq,0.5B,c4_plain,0,qwen0.5b_gptq4_c4_plain_s0,275.7,gptq_results.csv
+gptq,0.5B,c4_plain,1,qwen0.5b_gptq4_c4_plain_s1,278.2,gptq_results.csv
+gptq,0.5B,c4_plain,2,qwen0.5b_gptq4_c4_plain_s2,279.0,gptq_results.csv
+gptq,0.5B,inst_chat,0,qwen0.5b_gptq4_inst_chat_s0,275.2,gptq_results.csv
+gptq,0.5B,inst_chat,1,qwen0.5b_gptq4_inst_chat_s1,273.0,gptq_results.csv
+gptq,0.5B,inst_chat,2,qwen0.5b_gptq4_inst_chat_s2,266.2,gptq_results.csv
+gptq,0.5B,inst_plain,0,qwen0.5b_gptq4_inst_plain_s0,271.0,gptq_results.csv
+gptq,0.5B,inst_plain,1,qwen0.5b_gptq4_inst_plain_s1,277.1,gptq_results.csv
+gptq,0.5B,inst_plain,2,qwen0.5b_gptq4_inst_plain_s2,263.8,gptq_results.csv
+gptq,1.5B,c4_chat,0,qwen1.5b_gptq4_c4_chat_s0,679.4,gptq_results.csv
+gptq,1.5B,c4_chat,1,qwen1.5b_gptq4_c4_chat_s1,679.8,gptq_results.csv
+gptq,1.5B,c4_chat,2,qwen1.5b_gptq4_c4_chat_s2,631.6,gptq_results.csv
+gptq,1.5B,c4_plain,0,qwen1.5b_gptq4_c4_plain_s0,642.9,gptq_results.csv
+gptq,1.5B,c4_plain,1,qwen1.5b_gptq4_c4_plain_s1,679.3,gptq_results.csv
+gptq,1.5B,c4_plain,2,qwen1.5b_gptq4_c4_plain_s2,674.7,gptq_results.csv
+gptq,1.5B,inst_chat,0,qwen1.5b_gptq4_inst_chat_s0,678.7,gptq_results.csv
+gptq,1.5B,inst_chat,1,qwen1.5b_gptq4_inst_chat_s1,673.5,gptq_results.csv
+gptq,1.5B,inst_chat,2,qwen1.5b_gptq4_inst_chat_s2,674.2,gptq_results.csv
+gptq,1.5B,inst_plain,0,qwen1.5b_gptq4_inst_plain_s0,680.0,gptq_results.csv
+gptq,1.5B,inst_plain,1,qwen1.5b_gptq4_inst_plain_s1,675.7,gptq_results.csv
+gptq,1.5B,inst_plain,2,qwen1.5b_gptq4_inst_plain_s2,680.4,gptq_results.csv
