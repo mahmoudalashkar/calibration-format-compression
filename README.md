@@ -28,7 +28,7 @@ One-shot compression methods estimate layer statistics from a small calibration 
 | `results/paired_mcnemar.csv` | All 40 paired tests |
 | `results/summary_by_condition.csv` | Means and SDs by method, size and condition |
 | `results/compression_times.csv` | Compression time per run |
-| Release `v1.0` | `calib_results_clean.zip`: full results incl. per-prompt IFEval answers |
+
 
 ### Frozen code (SHA-256, first 16 hex digits)
 | File | Role | SHA-256 |
