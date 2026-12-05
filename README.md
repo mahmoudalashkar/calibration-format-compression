@@ -29,7 +29,6 @@ One-shot compression methods estimate layer statistics from a small calibration 
 | `results/summary_by_condition.csv` | Means and SDs by method, size and condition |
 | `results/compression_times.csv` | Compression time per run |
 
-
 ### Frozen code (SHA-256, first 16 hex digits)
 | File | Role | SHA-256 |
 |---|---|---|
@@ -40,8 +39,8 @@ One-shot compression methods estimate layer statistics from a small calibration 
 | `awq_study.py` | AWQ runner with checks | `ce338e4d6d6be44a` |
 | `gptq_study.py` | GPTQ runner with checks | `feb08d5d463c32c7` |
 | `eval.sh` | dense-baseline evaluation | `3d475850dfbb8fed` |
-| `analyze.py` | statistics | – |
-| `compression_times.py` | compression times | – |
+| `analyze.py` | statistics (needs the results archive) | `438f2844dbb4d3d8` |
+| `compression_times.py` | compression times | `6e2255c861c951cc` |
 
 Verify with: `sha256sum code/* | cut -c1-16`
 
